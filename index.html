@@ -596,9 +596,9 @@ window.onload = function() {
 
             sending = true;
             button.disabled = true;
-            button.textContent = 'Skickar...';
-            status.textContent = 'Vi skickar ditt svar, vänligen vänta...';
-            status.style.color = '#444';
+            button.textContent = 'Skickat!';
+            status.textContent = 'Tack för ditt svar! Din OSA har skickats.';
+            status.style.color = '#2E7D32';
 
             try {
                 const endpoint = form.action.replace('https://formsubmit.co/', 'https://formsubmit.co/ajax/');
